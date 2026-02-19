@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Nocturna Parking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg class="bg-svg" viewBox="0 0 1920 1080" preserveAspectRatio="none">
+    <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#2a003f"/>
+            <stop offset="100%" stop-color="#000000"/>
+        </linearGradient>
+    </defs>
+    <rect width="1920" height="1080" fill="url(#g1)"/>
+    <circle cx="1600" cy="200" r="400" fill="#5b00cc" opacity="0.08"/>
+    <circle cx="300" cy="900" r="500" fill="#7a00ff" opacity="0.05"/>
+</svg>
+
+<header>
+    <div class="logo">
+        <div class="logo-icon">AP</div>
+        <span>Acs Royal Parking bt.</span>
+    </div>
+</header>
+
+<main>
+    <form id="parkingForm" class="glass-card">
+        <h1>Parkolóház</h1>
+
+        <label>Parkolási zóna</label>
+        <select id="zone">
+            <option value="A">A zóna – 1000 Ft/óra</option>
+            <option value="B">B zóna – 800 Ft/óra</option>
+            <option value="C">C zóna – 600 Ft/óra</option>
+        </select>
+
+        <label>Jármű típusa</label>
+        <select id="vehicle">
+            <option value="auto">Személyautó</option>
+            <option value="truck">Teherautó (+20%)</option>
+            <option value="van">Kisbusz (+10%)</option>
+        </select>
+
+        <label>Parkolás kezdete</label>
+        <input type="time" id="startTime">
+
+        <label>Parkolás vége</label>
+        <input type="time" id="endTime">
+
+        <label class="checkbox">
+            <input type="checkbox" id="discount">
+            Bérletes kedvezmény (-15%)
+        </label>
+    </form>
+
+    <div class="limit-container">
+        <div class="limit-label">Napi limit kihasználtság</div>
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+    </div>
+
+    <div id="result"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
